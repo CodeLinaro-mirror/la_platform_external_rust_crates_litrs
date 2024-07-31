@@ -41,6 +41,7 @@ license {
 
 rust_library_host {
     name: "liblitrs",
+    host_cross_supported: false,
     crate_name: "litrs",
     cargo_env_compat: true,
     cargo_pkg_version: "0.3.0",
